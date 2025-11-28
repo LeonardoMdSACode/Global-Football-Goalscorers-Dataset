@@ -73,6 +73,11 @@ The model achieved a reasonable accuracy (~53%), which is expected due to the in
 * **Advanced Feature Engineering:** Create dynamic performance features, such as **Team Form** (results from recent matches) and **Head-to-Head** history.
 * **Incorporate External Data:** Utilize external data, such as historical **FIFA/Elo Ranking**, to provide a more robust and dynamic measure of team strength.
 
+---
+
+
+
+
 ## About global-football-goalscorers.ipynb
 
 # ⚽ Global Football Data Integration and Cleaning
